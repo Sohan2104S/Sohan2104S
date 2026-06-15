@@ -74,5 +74,5 @@ Console-based combat simulation with dynamic attack strategies, probability-base
 ---
 
 <p align="center">
-  <i>Open to backend roles · Full-time or internship · Remote or Nagpur / Pune</i>
+  <i>Open to backend roles · Full-time or internship · Remote or Nagpur / Pune / Hyderabad / Mumbai / Banglore</i>
 </p>
