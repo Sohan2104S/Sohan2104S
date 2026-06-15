@@ -1,123 +1,72 @@
-<div align="center">
+<h1 align="center">Hey, I'm Sohan Shastrakar 👋</h1>
 
-```bash
-sohan@dev:~$ whoami
-Sohan G. Shastrakar
+<p align="center">
+  <b>Java Backend Developer</b> · Spring Boot · REST APIs · MySQL · PostgreSQL
+</p>
 
-sohan@dev:~$ cat about.json
-{
-  "role"     : "Java Backend Developer",
-  "building" : "payment infra @ QuantumHarbour",
-  "focus"    : ["Spring Boot", "REST APIs", "MySQL/PostgreSQL"],
-  "status"   : "open to full-time / internship roles"
-}
-
-sohan@dev:~$ # reach me → shastrakar.sohan@gmail.com
-sohan@dev:~$ # linkedin  → linkedin.com/in/sohanshastrakar
-sohan@dev:~$ ▌
-```
-
-</div>
+<p align="center">
+  <a href="mailto:shastrakar.sohan@gmail.com">📧 Email</a> &nbsp;|&nbsp;
+  <a href="https://linkedin.com/in/sohanshastrakar">🔗 LinkedIn</a> &nbsp;|&nbsp;
+  📍 Nagpur, Maharashtra, India
+</p>
 
 ---
 
-## `// tech stack`
+## About Me
 
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=flat-square&logo=spring-boot&logoColor=white)
-![Spring MVC](https://img.shields.io/badge/Spring_MVC-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-%2359666C.svg?style=flat-square&logo=hibernate&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-%230052CC.svg?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-%23072654.svg?style=flat-square&logo=razorpay&logoColor=white)
-![WebSocket](https://img.shields.io/badge/WebSocket-black?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
+I build **scalable Java backends** — clean architecture, real-world integrations, and reliable APIs.
+
+Currently working as a **Software Developer Intern at QuantumHarbour Technologies**, resolving payment data inconsistencies across 380+ records, integrating Razorpay webhooks with HMAC signature verification, and building real-time features using WebSocket and cron-based automation.
+
+Previously at **Robowaves Pvt. Ltd**, I architected REST APIs serving 5,000+ users for an astronomy research platform with 99% uptime and 500+ daily requests.
 
 ---
 
-## `// impact by the numbers`
+## 🛠 Tech Stack
 
-| Metric | Value |
-|--------|-------|
-| 👥 Users served via production APIs | 5,000+ |
-| 📡 Daily API requests processed | 500+ |
-| ⚡ DB performance improvement (Workforce Pro) | 60% |
-| 💳 Payment records normalized at QuantumHarbour | 380+ |
-| 🟢 API uptime (Robowaves platform) | 99% |
-| 🗃️ DB tables architected | 10+ |
+**Backend**
+`Java` `Spring Boot` `Spring MVC` `Spring Data JPA` `Hibernate` `RESTful APIs` `JDBC`
 
----
+**Databases**
+`MySQL` `PostgreSQL`
 
-## `// experience`
-
-```
-▶  Software Developer Intern         QuantumHarbour Technologies
-   May 2026 → present · Remote
-   └─ Razorpay · HMAC verification · WebSocket · Cron jobs · SQL migrations
-
-▷  Backend Development Intern        Robowaves Pvt. Ltd
-   Aug 2025 → Jan 2026 · Pune
-   └─ Spring Boot APIs · 5K+ users · Role-based auth · MySQL schema design
-```
+**Integrations & Tools**
+`Razorpay` `WebSocket` `Cron Jobs` `HMAC Verification` `Git` `Linux` `Docker` `IntelliJ IDEA`
 
 ---
 
-## `// featured projects`
+## 🚀 Featured Projects
 
-### ⚡ [Workforce Pro — Employee Management Platform](https://github.com/Sohan2104S)
+### [Workforce Pro – Employee Management Platform](https://github.com/Sohan2104S)
+> Java · Spring Boot · PostgreSQL · Hibernate · RESTful APIs
 
-```
-Stack → Java · Spring Boot · PostgreSQL · Hibernate · RESTful APIs
-```
-
-Enterprise role-based access system (Admin / HR / Employee) with full CRUD,
-secure auth, and global exception handling via `@RestControllerAdvice`.
-Schema normalized to 3NF with composite indexing → **60% query performance gain**.
+Role-based access system for Admin, HR, and Employee users with full CRUD, secure auth, and global exception handling via `@RestControllerAdvice`. PostgreSQL schema normalized to 3NF with composite indexing — **60% performance improvement**.
 
 ---
 
-### 🧟 [ZombieVault — Survival Simulator](https://github.com/Sohan2104S)
+### [ZombieVault – Survival Simulator](https://github.com/Sohan2104S)
+> Core Java · OOP · Exception Handling
 
-```
-Stack → Core Java · Object-Oriented Design · Exception Handling
-```
-
-Console combat game with dynamic attack strategies, probability-based event system,
-and entity state management using `Player` and `Zombie` class composition.
+Console combat game with dynamic attack strategies, probability-based events, and entity state management using OOP composition.
 
 ---
 
-## `// github stats`
+## 📈 GitHub Stats
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sohan2104S&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=3fb950&icon_color=79c0ff&text_color=8b949e" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohan2104S&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=8b949e&langs_count=6" height="160"/>
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sohan2104S&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohan2104S&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="160"/>
+</p>
 
 ---
 
-## `// certifications`
+## 📜 Certifications
 
-```bash
-$ ls ./certifications/
-
-├── java-certification       # Symbiosis Skills University · 2024 · ID: 24115311
-└── hpe-software-engineering # Hewlett Packard Enterprise (Forage) · Spring Boot + Unit Testing
-```
+- **Java Certification** – Symbiosis Skills and Professional University (2024) · `#24115311`
+- **HPE Software Engineering** – Forage · Spring Boot REST + Unit Testing
 
 ---
 
-<div align="center">
-
-```
-// open to: full-time · internship · remote or Nagpur / Pune
-// shastrakar.sohan@gmail.com
-```
-
-</div>
+<p align="center">
+  <i>Open to backend roles · Full-time or internship · Remote or Nagpur / Pune / Bangalore</i>
+</p>
