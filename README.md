@@ -1,54 +1,41 @@
-<!-- HEADER BANNER -->
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════╗
-║     GET https://api.sohanshastrakar.dev/v1/profile       ║
-║     Status: 200 OK  ·  48ms  ·  application/json        ║
-╚══════════════════════════════════════════════════════════╝
+```bash
+sohan@dev:~$ whoami
+Sohan G. Shastrakar
+
+sohan@dev:~$ cat about.json
+{
+  "role"     : "Java Backend Developer",
+  "building" : "payment infra @ QuantumHarbour",
+  "focus"    : ["Spring Boot", "REST APIs", "MySQL/PostgreSQL"],
+  "status"   : "open to full-time / internship roles"
+}
+
+sohan@dev:~$ # reach me → shastrakar.sohan@gmail.com
+sohan@dev:~$ # linkedin  → linkedin.com/in/sohanshastrakar
+sohan@dev:~$ ▌
 ```
 
 </div>
 
-```json
-{
-  "name"              : "Sohan G. Shastrakar",
-  "role"              : "Java Backend Developer",
-  "status"            : "open_to_opportunities",
-  "location"          : "Nagpur, Maharashtra, India 🇮🇳",
-  "focus"             : ["scalable APIs", "clean architecture", "payment systems"],
-  "currently_building": "payment infra + real-time systems @ QuantumHarbour",
-  "contact"           : "shastrakar.sohan@gmail.com",
-  "linkedin"          : "linkedin.com/in/sohanshastrakar"
-}
-```
-
 ---
 
 ## `// tech stack`
-
-**Backend**
 
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=flat-square&logo=spring-boot&logoColor=white)
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-%2359666C.svg?style=flat-square&logo=hibernate&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-%230052CC.svg?style=flat-square&logoColor=white)
-
-**Databases**
-
+![REST APIs](https://img.shields.io/badge/REST_APIs-%230052CC.svg?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-
-**Integrations & Tools**
-
 ![Razorpay](https://img.shields.io/badge/Razorpay-%23072654.svg?style=flat-square&logo=razorpay&logoColor=white)
 ![WebSocket](https://img.shields.io/badge/WebSocket-black?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-%23000000.svg?style=flat-square&logo=intellij-idea&logoColor=white)
 
 ---
 
@@ -70,7 +57,7 @@
 ```
 ▶  Software Developer Intern         QuantumHarbour Technologies
    May 2026 → present · Remote
-   └─ Razorpay integration · HMAC verification · WebSocket · Cron jobs
+   └─ Razorpay · HMAC verification · WebSocket · Cron jobs · SQL migrations
 
 ▷  Backend Development Intern        Robowaves Pvt. Ltd
    Aug 2025 → Jan 2026 · Pune
@@ -87,8 +74,8 @@
 Stack → Java · Spring Boot · PostgreSQL · Hibernate · RESTful APIs
 ```
 
-Enterprise role-based access system (Admin / HR / Employee) with full CRUD operations,
-secure JWT-based auth, and global exception handling via `@RestControllerAdvice`.
+Enterprise role-based access system (Admin / HR / Employee) with full CRUD,
+secure auth, and global exception handling via `@RestControllerAdvice`.
 Schema normalized to 3NF with composite indexing → **60% query performance gain**.
 
 ---
@@ -100,7 +87,7 @@ Stack → Core Java · Object-Oriented Design · Exception Handling
 ```
 
 Console combat game with dynamic attack strategies, probability-based event system,
-and entity state management built on composition — `Player` and `Zombie` class hierarchy.
+and entity state management using `Player` and `Zombie` class composition.
 
 ---
 
@@ -120,8 +107,8 @@ and entity state management built on composition — `Player` and `Zombie` class
 ```bash
 $ ls ./certifications/
 
-├── java-certification.pdf          # Symbiosis Skills University · 2024 · ID: 24115311
-└── hpe-software-engineering.pdf    # Hewlett Packard Enterprise (Forage) · Spring Boot + Unit Testing
+├── java-certification       # Symbiosis Skills University · 2024 · ID: 24115311
+└── hpe-software-engineering # Hewlett Packard Enterprise (Forage) · Spring Boot + Unit Testing
 ```
 
 ---
@@ -130,7 +117,7 @@ $ ls ./certifications/
 
 ```
 // open to: full-time · internship · remote or Nagpur / Pune
-// ping me: shastrakar.sohan@gmail.com
+// shastrakar.sohan@gmail.com
 ```
 
 </div>
