@@ -1,78 +1,136 @@
-<h1 align="center">Hey, I'm Sohan Shastrakar 👋</h1>
+<!-- HEADER BANNER -->
+<div align="center">
 
-<p align="center">
-  <b>Java Backend Developer</b> · Spring Boot · REST APIs · MySQL · PostgreSQL
-</p>
+```
+╔══════════════════════════════════════════════════════════╗
+║     GET https://api.sohanshastrakar.dev/v1/profile       ║
+║     Status: 200 OK  ·  48ms  ·  application/json        ║
+╚══════════════════════════════════════════════════════════╝
+```
 
-<p align="center">
-  <a href="mailto:shastrakar.sohan@gmail.com">📧 Email</a> &nbsp;|&nbsp;
-  <a href="https://linkedin.com/in/sohanshastrakar">🔗 LinkedIn</a> &nbsp;|&nbsp;
-  📍 Nagpur, Maharashtra, India
-</p>
+</div>
+
+```json
+{
+  "name"              : "Sohan G. Shastrakar",
+  "role"              : "Java Backend Developer",
+  "status"            : "open_to_opportunities",
+  "location"          : "Nagpur, Maharashtra, India 🇮🇳",
+  "focus"             : ["scalable APIs", "clean architecture", "payment systems"],
+  "currently_building": "payment infra + real-time systems @ QuantumHarbour",
+  "contact"           : "shastrakar.sohan@gmail.com",
+  "linkedin"          : "linkedin.com/in/sohanshastrakar"
+}
+```
 
 ---
 
-## About Me
-
-I build **scalable Java backends** — clean architecture, real-world integrations, and reliable APIs.
-
-Currently working as a **Software Developer Intern at QuantumHarbour Technologies**, where I'm resolving payment data inconsistencies across 380+ records, integrating Razorpay webhooks with HMAC signature verification, and building real-time features using WebSocket and cron-based automation.
-
-Previously at **Robowaves Pvt. Ltd**, I architected REST APIs serving 5,000+ users for an astronomy research platform — zero major downtime, 500+ daily requests.
-
-I care about **maintainable code, solid database design, and systems that hold up under load**.
-
----
-
-## 🛠 Tech Stack
+## `// tech stack`
 
 **Backend**
-`Java` `Spring Boot` `Spring MVC` `Spring Data JPA` `Hibernate` `RESTful APIs` `JDBC`
+
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-%236DB33F.svg?style=flat-square&logo=spring-boot&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-%236DB33F.svg?style=flat-square&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-%2359666C.svg?style=flat-square&logo=hibernate&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-%230052CC.svg?style=flat-square&logoColor=white)
 
 **Databases**
-`MySQL` `PostgreSQL` · Schema normalization · Composite indexing · SQL migrations
+
+![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
 
 **Integrations & Tools**
-`Razorpay` `WebSocket` `Cron Jobs` `HMAC Verification` `Webhook Handling`
 
-**DevOps & Environment**
-`Git` `GitHub` `Linux (CLI)` `Docker (Basic)` `IntelliJ IDEA`
-
----
-
-## 🚀 Featured Projects
-
-### [Workforce Pro – Employee Management Platform](https://github.com/Sohan2104S)
-> Java · Spring Boot · PostgreSQL · Hibernate · RESTful APIs
-
-Enterprise-grade role-based access system (Admin / HR / Employee) with full CRUD, secure auth, and defensive exception handling via `@RestControllerAdvice`.  
-**Optimized PostgreSQL schema to 3NF with composite indexing — 60% performance improvement.**
+![Razorpay](https://img.shields.io/badge/Razorpay-%23072654.svg?style=flat-square&logo=razorpay&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-black?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-%23000000.svg?style=flat-square&logo=intellij-idea&logoColor=white)
 
 ---
 
-### [ZombieVault – Survival Simulator](https://github.com/Sohan2104S)
-> Core Java · OOP · Exception Handling
+## `// impact by the numbers`
 
-Console-based combat simulation with dynamic attack strategies, probability-based events, and entity state management using composition and encapsulation.
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sohan2104S&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohan2104S&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="160"/>
-</p>
+| Metric | Value |
+|--------|-------|
+| 👥 Users served via production APIs | 5,000+ |
+| 📡 Daily API requests processed | 500+ |
+| ⚡ DB performance improvement (Workforce Pro) | 60% |
+| 💳 Payment records normalized at QuantumHarbour | 380+ |
+| 🟢 API uptime (Robowaves platform) | 99% |
+| 🗃️ DB tables architected | 10+ |
 
 ---
 
-## 📜 Certifications
+## `// experience`
 
-- **Java Certification** – Symbiosis Skills and Professional University (2024) · `#24115311`
-- **HPE Software Engineering Simulation** – Forage · Spring Boot REST + Unit Testing
+```
+▶  Software Developer Intern         QuantumHarbour Technologies
+   May 2026 → present · Remote
+   └─ Razorpay integration · HMAC verification · WebSocket · Cron jobs
+
+▷  Backend Development Intern        Robowaves Pvt. Ltd
+   Aug 2025 → Jan 2026 · Pune
+   └─ Spring Boot APIs · 5K+ users · Role-based auth · MySQL schema design
+```
 
 ---
 
-<p align="center">
-  <i>Open to backend roles · Full-time or internship · Remote or Nagpur / Pune / Hyderabad / Mumbai / Banglore</i>
-</p>
+## `// featured projects`
+
+### ⚡ [Workforce Pro — Employee Management Platform](https://github.com/Sohan2104S)
+
+```
+Stack → Java · Spring Boot · PostgreSQL · Hibernate · RESTful APIs
+```
+
+Enterprise role-based access system (Admin / HR / Employee) with full CRUD operations,
+secure JWT-based auth, and global exception handling via `@RestControllerAdvice`.
+Schema normalized to 3NF with composite indexing → **60% query performance gain**.
+
+---
+
+### 🧟 [ZombieVault — Survival Simulator](https://github.com/Sohan2104S)
+
+```
+Stack → Core Java · Object-Oriented Design · Exception Handling
+```
+
+Console combat game with dynamic attack strategies, probability-based event system,
+and entity state management built on composition — `Player` and `Zombie` class hierarchy.
+
+---
+
+## `// github stats`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Sohan2104S&show_icons=true&theme=github_dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=3fb950&icon_color=79c0ff&text_color=8b949e" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohan2104S&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=8b949e&langs_count=6" height="160"/>
+
+</div>
+
+---
+
+## `// certifications`
+
+```bash
+$ ls ./certifications/
+
+├── java-certification.pdf          # Symbiosis Skills University · 2024 · ID: 24115311
+└── hpe-software-engineering.pdf    # Hewlett Packard Enterprise (Forage) · Spring Boot + Unit Testing
+```
+
+---
+
+<div align="center">
+
+```
+// open to: full-time · internship · remote or Nagpur / Pune
+// ping me: shastrakar.sohan@gmail.com
+```
+
+</div>
